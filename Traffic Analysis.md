@@ -115,3 +115,7 @@ def liveCaptureRate(interface, timeout=60):
 ### tcpdump
 
 [tcpdump Cheatsheet](https://gist.github.com/jforge/27962c52223ea9b8003b22b8189d93fb)
+
+### tshark
+
+[USB keyboard parser](https://github.com/TeamRocketIst/ctf-usb-keyboard-parser)
