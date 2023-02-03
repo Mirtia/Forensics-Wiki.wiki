@@ -1,5 +1,10 @@
 # Steganography
 
+## A noob's guide to stego
+
+> Oh no, I have a **.png** image!! What am I going to do?
+> Oh no, I have a **.jpg** image!! What am I going to do?
+
 ## Tools
 
 ### OpenCV
@@ -38,3 +43,8 @@ import cv2
 ### pillow
 
 An example of pillow library usage can be seen in this [Writeup](https://ctftime.org/writeup/27208).
+
+## Honorable Mentions
+
+- [Rick GOAT](https://0xrick.github.io/lists/stego/#steganography)
+Very useful and detailed information about a variety of stego tools.
