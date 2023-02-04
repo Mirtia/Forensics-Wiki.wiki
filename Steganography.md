@@ -1,10 +1,5 @@
 # Steganography
 
-## A noob's guide to stego
-
-> Oh no, I have a **.png** image!! What am I going to do?
-> Oh no, I have a **.jpg** image!! What am I going to do?
-
 ## Tools
 
 ### OpenCV
@@ -43,6 +38,21 @@ import cv2
 ### pillow
 
 An example of pillow library usage can be seen in this [Writeup](https://ctftime.org/writeup/27208).
+
+## PDF
+
+[peepdf](https://github.com/jesparza/peepdf)
+
+```bash
+pip install peepdf==0.3.2
+```
+
+## stegsolve
+
+Get [stegsolve](https://github.com/zardus/ctf-tools/blob/master/stegsolve/install).
+
+- Try out filters
+- Analyze &rarr; Data Extract (to extract specific channels)
 
 ## Honorable Mentions
 

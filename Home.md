@@ -1,1 +1,3 @@
-Welcome to the Forensics-Wiki wiki!
+# Forensics Wiki
+
+Welcome to the Forensics Wiki!
