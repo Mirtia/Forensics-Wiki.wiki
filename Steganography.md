@@ -54,6 +54,42 @@ Get [stegsolve](https://github.com/zardus/ctf-tools/blob/master/stegsolve/instal
 - Try out filters
 - Analyze &rarr; Data Extract (to extract specific channels)
 
+## exiftool
+
+```bash
+# show metadata
+exiftool <your_file_here>
+exiftool <your_file_here> -a
+exiftool -G -GPSAltitude -a <your_file_here>
+```
+
+## zsteg
+
+```bash
+zsteg <your_file_here>
+# extraction
+zsteg -E "b1,rgb,msb,xy" <your_file_here> > <output_file>
+```
+
+## steghide
+
+```bash
+steghide extract –sf <your_file_here>
+```
+
+## openstego
+
+Download [here](https://github.com/syvaidya/openstego/releases).
+
+## imagemagick
+
+```bash
+# https://legacy.imagemagick.org/script/convert.php
+convert <source_file> -resize 50% M <dest_file>
+identify <your_file_here>
+identify -verbose <your_file_here>
+```
+
 ## Honorable Mentions
 
 - [Rick GOAT](https://0xrick.github.io/lists/stego/#steganography)
