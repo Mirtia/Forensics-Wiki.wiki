@@ -40,7 +40,7 @@ stat <your_file_system>
 stat -f <your_file_system>
 ```
 
-## Commands for ext3, ext4 file systems
+## Commands for ext3, ext4 filesystems
 
 ```bash
 # recover deleted files from an ext3 or ext4 partition
