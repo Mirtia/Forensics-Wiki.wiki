@@ -18,6 +18,11 @@ volatility -f <image_dump> –profile=<your_profile> procdump -p <PID> --dump-di
 volatility -f <image_dump> –profile=<your_profile> memdump -p <PID> --dump-dir
 ```
 
+## dmde
+
+It is a useful tool to recover data from various types of storage media, such as hard drives, flash drives, memory cards ...
+Download [here](https://dmde.com/).
+
 ## tune2fs
 
 Adjust tunable filesystem parameters on ext2/ext3/ext4 filesystems
