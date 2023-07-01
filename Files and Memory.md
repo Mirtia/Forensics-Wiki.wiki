@@ -45,6 +45,11 @@ stat <your_file_system>
 stat -f <your_file_system>
 ```
 
+## chainsaw
+
+Chainsaw is available in the [following repository](https://github.com/WithSecureLabs/chainsaw).
+Useful for examining event logs, with a plethora of options to run.
+
 ## Commands for ext3, ext4 filesystems
 
 ```bash

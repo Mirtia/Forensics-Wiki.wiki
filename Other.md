@@ -29,3 +29,15 @@ binwalk -e --carve <your_file_here>
 
 Download [.iso](https://tsurugi-linux.org/downloads.php)
 Based on ubuntu with preinstalled [Tools](https://tsurugi-linux.org/documentation_tsurugi_linux_tools_listing_2020.php).
+
+## php
+
+When there is obfuscated .php code I always use [OnlinePHP.io](https://onlinephp.io/)
+
+## obfuscated shell
+
+**Windows PowerShell ISE** is always useful when there is an obfuscated shell command present. It is common place with the following pattern:
+
+```bash
+powerShell.exe -WindowStyle hiddeN -ExecuTionPolicy ByPasS -enc JAB7AFsAfgBAAH0AIAA9gibberish
+```

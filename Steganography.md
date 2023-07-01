@@ -1,5 +1,7 @@
 # Steganography
 
+I don't know if including Steganography in Forensics is correct, but I decided to write something down anyway.
+
 ## Tools
 
 ### OpenCV
@@ -45,6 +47,15 @@ An example of pillow library usage can be seen in this [Writeup](https://ctftime
 
 ```bash
 pip install peepdf==0.3.2
+```
+
+## .docx Macros
+
+One word, **oletools**. Install via pip.
+
+```bash
+# extract macros
+olevba -c /path/to/doc 
 ```
 
 ## stegsolve

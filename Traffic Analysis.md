@@ -81,7 +81,7 @@ import pyshark
 
 nest_asyncio.apply()
 
-def liveCaptureRate(interface, timeout=60):
+def live_capture(interface, timeout=60):
     """
     Live capture packets from given interface.
     Print tls packets.    
