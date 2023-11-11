@@ -17,6 +17,13 @@ volatility -f <image_dump> --profile=<your_profile> malfind
 volatility -f <image_dump> --profile=<your_profile> procdump -p <PID> --dump-dir
 volatility -f <image_dump> --profile=<your_profile> memdump -p <PID> --dump-dir
 ```
+
+or 
+
+```bash
+python vol.py [plugin] -f [image] --profile=[profile] 
+```
+
 A little note on volatility. The old volatility runs on python 2. I've always experienced issues with volatility.
 So, the best solution I found was using a docker image created by [@oste](https://hub.docker.com/r/oste/volatility2).
 I only managed to pull the image with ``im64`` tag. 
