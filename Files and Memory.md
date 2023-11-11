@@ -6,16 +6,16 @@
 volatility -f <image_dump> imageinfo
 # specify profile
 # e.g. –profile=WinXPSP2x86
-volatility -f <image_dump> –profile=<your_profile> printkey -K "YOUR/REGISTRY/KEY/HERE"
+volatility -f <image_dump> --profile=<your_profile> printkey -K "YOUR/REGISTRY/KEY/HERE"
 # show connections
-volatility -f <image_dump> –profile=<your_profile> connections
+volatility -f <image_dump> --profile=<your_profile> connections
 # search for PID match with connections
-volatility -f <image_dump> –profile=<your_profile> pslist
+volatility -f <image_dump> --profile=<your_profile> pslist
 # search for malware
-volatility -f <image_dump> –profile=<your_profile> malfind
+volatility -f <image_dump> --profile=<your_profile> malfind
 # dump the process
-volatility -f <image_dump> –profile=<your_profile> procdump -p <PID> --dump-dir
-volatility -f <image_dump> –profile=<your_profile> memdump -p <PID> --dump-dir
+volatility -f <image_dump> --profile=<your_profile> procdump -p <PID> --dump-dir
+volatility -f <image_dump> --profile=<your_profile> memdump -p <PID> --dump-dir
 ```
 A little note on volatility. The old volatility runs on python 2. I've always experienced issues with volatility.
 So, the best solution I found was using a docker image created by [@oste](https://hub.docker.com/r/oste/volatility2).
